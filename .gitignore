@@ -1,0 +1,7 @@
+# source downloads (large, fetched per docs/DATA-SOURCES.md)
+data/src/
+
+# full database builds (distributed as release assets, not repo files)
+*.csv.gz
+__pycache__/
+*.pyc
