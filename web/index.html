@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ingredient-lookup (demo)</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+  <h1>ingredient-lookup</h1>
+  <p class="sub">Demo over the 250-product sample. Type a UPC or part of a
+  product name. No score. Just what is in it.</p>
+  <form id="search-form">
+    <input id="q" type="text" inputmode="search"
+           placeholder="0027000380642 or crushed tomatoes" autocomplete="off">
+    <button type="submit">Look up</button>
+  </form>
+  <p id="status"></p>
+  <section id="results"></section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
