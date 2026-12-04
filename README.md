@@ -92,6 +92,7 @@ lookup.py          CLI: lookup by UPC, search by name or ingredient
 src/
   build_merge.py   rebuilds the merged database from the two sources
   edit_gate.py     evidence gate every database edit must pass
+  allergens.py     FDA allergen flagging, stated vs may-contain kept separate
 data/
   sample_products.csv   250-product sample of the full database
 docs/
