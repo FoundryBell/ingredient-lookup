@@ -22,8 +22,10 @@ Early, working, in active development.
   is applied.
 - The lookup CLI works against the full database and against the sample in
   this repo.
-- The web demo in [web/](web/) runs against the sample data while the full
-  database packaging is finished.
+- The full database is published as a versioned download: see
+  [release v1.0.0](https://github.com/FoundryBell/ingredient-lookup/releases/tag/v1.0.0)
+  (530,805 products, gzipped CSV, checksum in the release notes).
+- The web demo in [web/](web/) runs against the sample data.
 - Per-ingredient evidence summaries (benefits, harms, who should care) are
   the current build focus. See [ROADMAP.md](ROADMAP.md).
 
